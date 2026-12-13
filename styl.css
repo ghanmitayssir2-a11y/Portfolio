@@ -1,0 +1,114 @@
+/* ===== General ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: #060a1f; color: white; font-family: Arial, sans-serif; line-height: 1.6; }
+section { padding: 80px 8%; }
+a { color: inherit; text-decoration: none; }
+p { color: #b8bcd0; }
+h2 { margin-bottom: 15px; }
+.center { text-align: center; }
+
+/* ===== Header ===== */
+header {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 10px; padding: 18px 8%; background: #060a1f;
+  border-bottom: 1px solid #1c2145;
+}
+.logo { margin: 0; }
+.logo span, h1 span, .tag { color: #8b6cff; }
+nav { display: flex; flex-wrap: wrap; gap: 25px; }
+nav a { transition: color 0.3s; border-bottom: 2px solid transparent; }
+nav a:hover { color: #8b6cff; border-color: #8b6cff; }
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block; padding: 11px 24px; margin: 8px 8px 8px 0;
+  background: linear-gradient(90deg, #4f6bff, #9b5cff);
+  color: white; border: 1px solid transparent; border-radius: 6px;
+  cursor: pointer; transition: 0.3s;
+}
+.btn:hover { transform: translateY(-4px); box-shadow: 0 8px 20px #7c5cff80; }
+.btn-border { background: none; border-color: white; }
+
+/* ===== Home ===== */
+.hero, .about, .contact {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;
+}
+h1 { font-size: 3.2rem; }
+.small { font-size: 0.8rem; margin: 25px 0 10px; }
+.techs span {
+  display: inline-block; padding: 6px 12px; margin: 0 8px 8px 0;
+  border: 1px solid #2b3170; border-radius: 6px; transition: 0.3s;
+}
+.techs span:hover { background: #8b6cff; transform: scale(1.15); }
+
+.hero-photo { position: relative; justify-self: center; }
+.circle {
+  width: 320px; height: 320px; border-radius: 50%; overflow: hidden;
+  background: linear-gradient(#9b5cff, #3b3fa8);
+}
+.circle img { width: 100%; height: 100%; object-fit: cover; }
+.code-card {
+  position: absolute; right: -40px; bottom: -20px;
+  background: #0d1230; border: 1px solid #2b3170; border-radius: 10px;
+  padding: 15px; font-size: 0.8rem; color: #ffb27a;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+/* ===== About ===== */
+.about { background: #0a0f2b; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.box, .card {
+  background: #0d1230; border: 1px solid #232961; border-radius: 10px; transition: 0.4s;
+}
+.box { padding: 20px; text-align: center; }
+.box:hover, .card:hover { transform: translateY(-10px); border-color: #8b6cff; }
+
+/* ===== Skills ===== */
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px; margin-top: 30px;
+}
+.skill p { display: flex; justify-content: space-between; }
+.bar { height: 7px; background: #232961; border-radius: 5px; }
+.bar div { height: 100%; width: 0; background: #8b6cff; border-radius: 5px; transition: width 1.5s; }
+
+/* ===== Projects ===== */
+.card { overflow: hidden; padding-bottom: 20px; }
+.card h3, .card p { padding: 0 18px; }
+.card-img {
+  height: 150px; margin-bottom: 15px; padding: 10px 18px;
+  background: linear-gradient(135deg, #4b2a8a, #16205a); transition: 0.4s;
+}
+.card:hover .card-img { filter: brightness(1.4); }
+
+/* ===== Contact ===== */
+.contact { background: #1c2145; }
+form {
+  padding: 30px; background: #ffffff18; border: 1px solid #ffffff40;
+  box-shadow: 0 0 60px #9b5cff55; backdrop-filter: blur(10px);
+}
+input, textarea {
+  width: 100%; padding: 13px; margin-bottom: 14px;
+  background: #00000055; color: white; border: 1px solid transparent; transition: 0.3s;
+}
+input:focus, textarea:focus { outline: none; border-color: #8b6cff; }
+form .btn { background:#16205a; }
+
+footer { text-align: center; padding: 30px; }
+
+/* ===== Animation au scroll ===== */
+.reveal { opacity: 0; translate: 0 50px; transition: opacity 0.8s, translate 0.8s, transform 0.4s; }
+.reveal.show { opacity: 1; translate: 0 0; }
+
+/* ===== Telephone ===== */
+@media (max-width: 800px) {
+  .hero, .about, .contact { grid-template-columns: 1fr; }
+  h1 { font-size: 2.3rem; }
+  .circle { width: 250px; height: 250px; }
+  .code-card { right: -10px; }
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Tayssir</title>
+    <link rel="stylesheet" href="styl.css" />
+  </head>
+  <body>
+    <header>
+      <h2 class="logo"><span>&lt;/&gt;</span> CodeCraft</h2>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn">Hire Me</a>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-text reveal">
+        <p class="tag">I'M A WEB DEVELOPER</p>
+        <h1>Hi, I'm <span>Tayssir</span></h1>
+        <h2>I build things for the web.</h2>
+        <p>
+          I'm a passionate web developer who loves building simple and modern
+          websites.
+        </p>
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="cv.pdf" class="btn btn-border" download>Download CV</a>
+        <p class="small">TECHNOLOGIES I WORK WITH</p>
+        <div class="techs">
+          <span>HTML</span><span>CSS</span><span>Java</span><span>Python</span
+          ><span>C / C++</span>
+        </div>
+      </div>
+
+      <div class="hero-photo reveal">
+        <div class="circle">
+          <img src="tayssir.jpg" alt="Tayssir" />
+        </div>
+        <pre class="code-card">
+const developer = {
+  name: "Tayssir",
+  skills: ["HTML", "CSS"],
+  passion: "Web"
+};</pre
+        >
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="reveal">
+        <p class="tag">ABOUT ME</p>
+        <h2>I'm passionate about creating digital solutions</h2>
+        <p>
+          I'm a business computing student at the University of Jendouba. I want
+          to bring ideas to life through clean and user-friendly code.
+        </p>
+      </div>
+      <div class="stats reveal">
+        <div class="box">
+          <h3>1st</h3>
+          <p>Year of Licence</p>
+        </div>
+        <div class="box">
+          <h3>5</h3>
+          <p>Languages of code</p>
+        </div>
+        <div class="box">
+          <h3>3</h3>
+          <p>Spoken languages</p>
+        </div>
+        <div class="box">
+          <h3>16h+</h3>
+          <p>Available daily</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <p class="tag center">MY SKILLS</p>
+      <h2 class="center">Technologies I Use</h2>
+      <div class="grid reveal">
+        <div class="skill">
+          <p>HTML <span>70%</span></p>
+          <div class="bar"><div data-width="70%"></div></div>
+        </div>
+        <div class="skill">
+          <p>CSS <span>55%</span></p>
+          <div class="bar"><div data-width="55%"></div></div>
+        </div>
+        <div class="skill">
+          <p>JavaScript <span>30%</span></p>
+          <div class="bar"><div data-width="30%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Python <span>60%</span></p>
+          <div class="bar"><div data-width="60%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Java <span>50%</span></p>
+          <div class="bar"><div data-width="50%"></div></div>
+        </div>
+        <div class="skill">
+          <p>C / C++ <span>55%</span></p>
+          <div class="bar"><div data-width="55%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="tag center">FEATURED PROJECTS</p>
+      <h2 class="center">My Work</h2>
+      <div class="grid">
+        <div class="card reveal">
+          <div class="card-img">01</div>
+          <h3>Hair Salon Website</h3>
+          <p>A website for a hair salon. (In progress)</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-img">02</div>
+          <h3>My Portfolio</h3>
+          <p>Made with HTML, CSS and JavaScript.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-img">03</div>
+          <h3>Next Project</h3>
+          <p>Coming soon.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="reveal">
+        <h2>Let's Talk About Your Project</h2>
+        <p>Send me a message and I will answer you.</p>
+      </div>
+      <form id="form" class="reveal">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <input type="text" id="subject" placeholder="Your Subject" required />
+        <textarea
+          id="message"
+          rows="6"
+          placeholder="Brief about your project..."
+          required
+        ></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+
+    <footer>
+      <h3>Follow Me</h3>
+      <p><a href="tel:+21656213380">56213380</a></p>
+      <p>
+        <a href="mailto:ghanmitayssir2@gmail.com">ghanmitayssir2@gmail.com</a>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
